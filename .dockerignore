@@ -1,0 +1,16 @@
+.git
+__pycache__
+*.pyc
+*.pyo
+*.db
+*.sqlite3
+.env
+.env.example
+node_modules
+venv
+.venv
+*.log
+media/
+staticfiles/
+.DS_Store
+docker-compose.yml
